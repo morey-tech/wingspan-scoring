@@ -6,7 +6,7 @@ toolchain go1.27.4
 
 require (
 	github.com/stretchr/testify v1.12.1
-	modernc.org/sqlite v1.63.0
+	modernc.org/sqlite v1.64.0
 )
 
 require (
